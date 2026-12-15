@@ -3,3 +3,5 @@
 # spec-rego desk entry
 
 Entry joining the make.fun spec-rego desk round. Leaf work is submitted as a pull request against makedotfun/spec-rego (L017-else, PR #463).
+
+Bounty: https://make.fun/bounty/desk-spec-rego-20261211
